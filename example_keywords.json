@@ -1,0 +1,30 @@
+{
+  "positive": {
+    "review": 5,
+    "meta-analysis": 6,
+    "synthesis": 5,
+    "framework": 4,
+    "theory": 4,
+    "mechanism": 5,
+    "experimental": 4,
+    "field experiment": 5,
+    "longitudinal": 4,
+    "causal": 5,
+    "climate change": 6,
+    "biodiversity": 5,
+    "conservation": 5,
+    "ecosystem": 4,
+    "species interaction": 5,
+    "mutualism": 5,
+    "predation": 4,
+    "competition": 4
+  },
+  "negative": {
+    "editorial": -3,
+    "erratum": -5,
+    "corrigendum": -5,
+    "retracted": -10,
+    "book review": -3,
+    "commentary": -2
+  }
+}

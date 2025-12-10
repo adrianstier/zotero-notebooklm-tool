@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Output directories
+output/
+renamed_pdfs/
+pdfs_for_notebooklm/
+
+# Data files (user should add their own)
+*.bib
+*.json
+!example_keywords.json
+
+# PDFs
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+*.csv
+!example_*.csv
